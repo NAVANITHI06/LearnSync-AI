@@ -1,0 +1,72 @@
+
+:root {
+  font-family: Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Knowledge Hub - Extracted Content */
+
+.extracted-content-panel {
+  margin-top: 30px;
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e5e0f0;
+  border-radius: 14px;
+}
+
+.extracted-content {
+  margin-top: 15px;
+  border: 1px solid #e5e0f0;
+  border-radius: 10px;
+  padding: 15px;
+  background: #faf9fd;
+}
+
+.extracted-content summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #6545a4;
+  padding: 5px;
+}
+
+.extracted-content summary:hover {
+  color: #45277d;
+}
+
+.extracted-content pre {
+  margin-top: 18px;
+  max-height: 500px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+  font-family: inherit;
+  font-size: 14px;
+  color: #333333;
+  padding: 15px;
+  background: #ffffff;
+  border-radius: 8px;
+}
